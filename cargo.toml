@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/vice-engine", "apps/vice-editor"]
+resolver = "3"
