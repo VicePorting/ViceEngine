@@ -24,8 +24,8 @@ Vice Studios is considering a source-access licensing model inspired by Unreal E
 
 ## Development updates
 
-Development updates will be shared on the Vice Studios website. For questions, contact [hello@vicestudios.com](mailto:hello@vicestudios.com).
+Development updates will be shared on the Vice Studios website. For questions, contact [hello@vicestudios.org](mailto:hello@vicestudios.org).
 
 ## Contact
 
-Vice Studios: [hello@vicestudios.com](mailto:hello@vicestudios.com)
+Vice Studios: [hello@vicestudios.org](mailto:hello@vicestudios.org)
